@@ -1,0 +1,9 @@
+playwright
+playwright-stealth
+sqlalchemy
+psycopg[binary]
+apscheduler
+python-dotenv
+pytest
+pytest-asyncio
+greenlet
